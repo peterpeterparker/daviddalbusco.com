@@ -15,7 +15,7 @@ I've been using Mailchimp to send my newsletter for the last seven years without
 
 Still, I never moved away, for the sole reason that, even though the service felt too pricey, no other provider actually seemed worth the migration effort.
 
-As you may know, my mailing list is only there to share my blog posts: one post equals one newsletter. Generally, I share an article per month, if not less. In other words, I pay a monthly subscription to send, on average, less than one email to roughly 700 subscribers.
+I mean, my use case is also pretty basic: my mailing list is only there to share my blog posts, one post equals one newsletter. Generally, I share an article per month, if not less. In other words, I pay a monthly subscription to send, on average, less than one email to roughly 700 subscribers.
 
 Lately, reflecting on this, and on blogging more generally, I realized I don't really care that much anymore about "promoting" my content. By extension, I felt I should rather delete my Mailchimp account and just save the money.
 

@@ -21,10 +21,13 @@ jobs:
           blog_base_url: 'https://daviddalbusco.com'
           blog_author: 'David'
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          mailchimp_api_key: ${{ secrets.MAILCHIMP_API_KEY }}
-          mailchimp_reply_to: 'david.dalbusco@gmail.com'
-          mailchimp_list_id: '3a584996fb'
-          mailchimp_test_emails: 'david.dalbusco@gmail.com'
+          newsletter_provider: 'listmonk'
+          newsletter_test_emails: 'david.dalbusco@gmail.com'
+          listmonk_url: 'https://newsletter.daviddalbusco.ch'
+          listmonk_api_user: 'github-action'
+          listmonk_api_token: ${{ secrets.LISTMONK_API_TOKEN }}
+          listmonk_list_id: '3'
+          listmonk_reply_to: 'david.dalbusco@gmail.com'
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
           telegram_bot_token: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           telegram_chat_id: ${{ secrets.TELEGRAM_CHAT_ID }}

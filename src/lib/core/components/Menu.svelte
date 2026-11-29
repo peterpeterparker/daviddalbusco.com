@@ -44,7 +44,7 @@
 			>
 
 			<a
-				href="http://eepurl.com/iXHDy2"
+				href="https://newsletter.daviddalbusco.ch/subscription/form"
 				target="_blank"
 				onclick={navigate}
 				rel="external noopener noreferrer"

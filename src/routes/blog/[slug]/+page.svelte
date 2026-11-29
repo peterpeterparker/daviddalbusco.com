@@ -86,7 +86,7 @@
 	<div class="actions" bind:this={anchor}>
 		<a
 			class="newsletter"
-			href="http://eepurl.com/iXHDy2"
+			href="https://newsletter.daviddalbusco.ch/subscription/form"
 			target="_blank"
 			rel="external noopener noreferrer">Subscribe to my newsletter</a
 		>

@@ -11,5 +11,5 @@
 		for fun.
 	</p>
 
-	<Link href="http://eepurl.com/iXHDy2" external>Sign up</Link>
+	<Link href="https://newsletter.daviddalbusco.ch/subscription/form" external>Sign up</Link>
 </Section>

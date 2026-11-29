@@ -64,7 +64,7 @@ There are various providers like Mailgun, Brevo, Resend and others but I went wi
 
 There was one catch though: SES in the Zürich region doesn't offer an SMTP endpoint. So I couldn't use the closest location and instead had to fall back on another European region. I went with the one assigned when I created my project in the AWS console (Stockholm).
 
-Which leads me to another important catch and learning I want to share: the AWS UI/UX is still absolutely garbage. The kind of platform that makes Microsoft look like geniuses. Without an LLM I'm not sure I would even have managed to navigate through it. I literally had to ask for direct links sometimes.
+Which leads me to another important catch and learning I want to share: the AWS UI/UX is still an absolutely confusing mess. The kind of platform that makes Microsoft look like geniuses. Without an LLM I'm not sure I would even have managed to navigate through it. I literally had to ask for direct links sometimes.
 
 Therefore, here's an important tip: use infrastructure as code and skip anything manual, entirely or as much as possible!
 
@@ -111,8 +111,9 @@ export const createNewsletterProvider = (): Newsletter => {
 };
 ```
 
-In other words: clean and maintainable = low human and token costs.
+In other words: clean and maintainable = low human and token costs (*)
 
+_(\*) according to David Dal Busco's Trust Me Bro Institute for AI Research_
 ---
 
 ## Go big or go home

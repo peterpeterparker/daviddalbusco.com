@@ -112,8 +112,6 @@ export const createNewsletterProvider = (): Newsletter => {
 
 In other words: clean and maintainable = low human and token costs.
 
-Singleton, factory and other patterns you learn at school for the win (probably 😄).
-
 ---
 
 ## Go big or go home

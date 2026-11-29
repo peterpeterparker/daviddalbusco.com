@@ -33,7 +33,7 @@ I generally share technical content or even tutorials about how to do this or th
 .
 .
 
-That said, you are still here? Ok, then here are a few key points that could maybe (?) be interesting if you wish to implement something similar.
+Still here? Ok, then here are a few key points that could maybe (?) be interesting if you wish to implement something similar.
 
 ---
 

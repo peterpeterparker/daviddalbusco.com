@@ -114,6 +114,7 @@ export const createNewsletterProvider = (): Newsletter => {
 In other words: clean and maintainable = low human and token costs (*)
 
 _(\*) according to David Dal Busco's Trust Me Bro Institute for AI Research_
+
 ---
 
 ## Go big or go home

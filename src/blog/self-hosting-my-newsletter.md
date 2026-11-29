@@ -47,7 +47,7 @@ I deployed listmonk with Docker on one of the servers I already have at Hetzner.
 
 </div>
 
-hat I did do this weekend though: I rotated my SSH keys, following the same approach I used in a recent project, with keys that require human interaction.
+What I did do this weekend though: I rotated my SSH keys, following the same approach I used in a recent project, with keys that require human interaction.
 
 A bit like enabling 2FA on a platform I sign in to is a must, I felt a password-protected SSH key stored on my machine was a bit meh. After all, everything is at risk nowadays, and even tools like these are starting to get hacked, as we saw with [1Password this week](https://x.com/1Password/status/2125642686443258030).
 

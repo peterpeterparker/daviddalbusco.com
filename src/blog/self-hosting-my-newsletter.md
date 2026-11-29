@@ -5,6 +5,7 @@ title: Self-hosting my newsletter
 description: "A few notes on migrating my newsletter from Mailchimp to my server."
 tags: "#selfhosting #newsletter"
 image: "https://daviddalbusco.com/assets/images/debora-pilati-dOG0z4-gqp0-unsplash.jpg"
+standard_site: "at://did:plc:fxmgj7lnas3ewnc3hmpx2vg6/site.standard.document/3n3hhc2fdk42n"
 ---
 
 ![](https://daviddalbusco.com/assets/images/debora-pilati-dOG0z4-gqp0-unsplash.jpg)

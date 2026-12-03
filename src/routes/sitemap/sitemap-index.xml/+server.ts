@@ -6,7 +6,7 @@ export const prerender = true;
 
 const url = 'https://daviddalbusco.com/';
 
-const staticPages: string[] = ['blog', 'portfolio', 'trails'];
+const staticPages: string[] = ['blog', 'portfolio', 'trails', 'services'];
 
 export const GET = async (): Promise<Response> => {
 	const headers: Record<string, string> = {
@@ -47,9 +47,11 @@ const pages = (): string[] => {
 	const portfolio = listSlugs({ path: 'portfolio' });
 	const trails = listSlugs({ path: 'trails' });
 	const trailYears = [...new Set(trails.map(({ group }) => group).filter(notEmptyString))];
+	const services = listSlugs({ path: 'services' });
 
 	return [
 		...staticPages,
+		...services.map(({ name: slug }) => `services/${slug}`),
 		...blog.map(({ name: slug }) => `blog/${slug}`),
 		...portfolio.map(({ name: slug }) => `portfolio/${slug}`),
 		...trailYears.map((year) => `trails/${year}`),

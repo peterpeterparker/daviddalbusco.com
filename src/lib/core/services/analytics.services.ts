@@ -12,7 +12,11 @@ export const initAnalytics = async () => {
 	});
 };
 
-type TrackEvent = { name: 'contact-hero' } | { name: 'contact-about' } | { name: 'contact-menu' };
+type TrackEvent =
+	| { name: 'contact-hero' }
+	| { name: 'contact-about' }
+	| { name: 'contact-menu' }
+	| { name: 'contact-services' };
 
 export const track = async ($event: TrackEvent) => {
 	const prod = import.meta.env.PROD;

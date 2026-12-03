@@ -31,8 +31,11 @@
 				><h2 in:fly={{ y: 100, duration: 500 }}>Portfolio</h2></a
 			>
 
+			<a href="/services" onclick={navigate}><h2 in:fly={{ y: 100, duration: 500 }}>Services</h2></a
+			>
+
 			<a href="/#projects" onclick={navigate} rel="external"
-				><h2 in:fly={{ y: 100, duration: 500 }}>Projects</h2></a
+				><h2 in:fly={{ y: 100, duration: 500 }}>Side Projects</h2></a
 			>
 
 			<a href="/#about" onclick={navigate} rel="external"

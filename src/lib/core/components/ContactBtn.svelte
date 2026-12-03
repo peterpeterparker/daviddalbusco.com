@@ -4,7 +4,7 @@
 	import { track } from '#lib/core/services/analytics.services.js';
 
 	interface Props {
-		eventName: 'contact-hero' | 'contact-about';
+		eventName: 'contact-hero' | 'contact-about' | 'contact-services';
 		children: Snippet;
 	}
 

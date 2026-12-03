@@ -10,6 +10,7 @@
 	import { cleanBodyStyles } from '#lib/core/utils/styles.utils.js';
 	import Hero from '#lib/core/components/Hero.svelte';
 	import Services from '#lib/core/components/Services.svelte';
+	import { HOME_TITLE } from '#lib/core/constants.js';
 
 	interface Props {
 		data: ServerPageData;
@@ -34,7 +35,7 @@
 </script>
 
 <svelte:head>
-	<Seo />
+	<Seo title={HOME_TITLE} />
 
 	<style>
 		body {

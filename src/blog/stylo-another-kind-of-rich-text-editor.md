@@ -14,7 +14,7 @@ _Photo by [Amy Hirschi](https://unsplash.com/@amyhirschi?utm_source=unsplash&utm
 
 ---
 
-So, I developed a new open source WYSIWYG interactive editor for JavaScript. Its goal is to bring great user experience and interactivity to the web, for everyone, with no dependencies. I called it: [Stylo](https://stylojs.com/).
+So, I developed a new open source WYSIWYG interactive editor for JavaScript. Its goal is to bring great user experience and interactivity to the web, for everyone, with no dependencies. I called it: [Stylo](https://github.com/peterpeterparker/stylo).
 
 ---
 
@@ -139,7 +139,7 @@ I did use it — not without noticing many bugs I need to fix — to write this 
 
 ### Conclusion
 
-I am well aware there is still quite some work to make [Stylo](https://stylojs.com) bulletproof but it is quite exciting because it is also challenging 😉.
+I am well aware there is still quite some work to make [Stylo](https://github.com/peterpeterparker/stylo) bulletproof but it is quite exciting because it is also challenging 😉.
 
 To infinity and beyond!
 David

@@ -90,7 +90,7 @@ While using or developing on the Internet Computer (IC), especially using Juno, 
 
 Given the limitation mentioned above, the absence of a dapp that allows for submitting proposals for Snses through a UI, and the fact that dogfooding Juno is always beneficial, I decided to create [proposals.network](https://proposals.network/).
 
-This project took more than just a weekend to complete — it was more like a week of hobby work, but I’m quite pleased with the result. For the design, I employed patterns and colors from the [Neo-Brutalism UI](https://neo-brutalism-ui-library.vercel.app/) component library and experimented with [Titap](https://tiptap.dev/). I chose to do this because a year ago, I developed [Stylo.js](https://stylojs.com/), and even though I’ve essentially deprecated that project, I wanted to see how it would hold up in practice.
+This project took more than just a weekend to complete — it was more like a week of hobby work, but I’m quite pleased with the result. For the design, I employed patterns and colors from the [Neo-Brutalism UI](https://neo-brutalism-ui-library.vercel.app/) component library and experimented with [Titap](https://tiptap.dev/). I chose to do this because a year ago, I developed [Stylo.js](https://github.com/peterpeterparker/stylo), and even though I’ve essentially deprecated that project, I wanted to see how it would hold up in practice.
 
 It was fascinating to note that integrating authentication, data persistence, custom domains, and even analytics was actually the quickest part of the process. I might not be doing something entirely wrong with [Juno](https://juno.build/).
 
